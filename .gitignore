@@ -1,0 +1,10 @@
+_site/
+__pycache__/
+.DS_Store
+.claude/
+# Unfinished posts stay on this computer
+drafts/
+# Keep private documents out of the public repository
+*.docx
+*.pdf
+/Gemini_Generated_Image.png
