@@ -1,0 +1,19 @@
+<section class="wrap page-head contact">
+  <div>
+    <h1>Write to me</h1>
+    <p class="lede">Compare notes on an AI project, or invite me to speak at your event. I'd like to hear what you're working on.</p>
+    <p>You can also email <a href="mailto:$email">$email</a> or find me on <a href="$linkedin">LinkedIn</a>.</p>
+  </div>
+  <form id="contact-form" action="mailto:$email" method="get" data-email="$email">
+    <label for="name">Your name</label>
+    <input id="name" autocomplete="name" required>
+    <label for="subject">Subject</label>
+    <input id="subject" name="subject" required>
+    <label for="message">Message</label>
+    <textarea id="message" name="body" rows="7" required></textarea>
+    <button class="button" type="submit">Open in my email</button>
+    <p class="hint">This opens your email app with the message filled in. Nothing is sent until you press send there.</p>
+    <div id="after" role="status"></div>
+  </form>
+</section>
+<script src="contact.js"></script>
